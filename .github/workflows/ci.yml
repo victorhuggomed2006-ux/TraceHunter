@@ -104,7 +104,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - uses: bridgecrewio/checkov-action@172e92467db810283fc976574dcdd08a704bc432 # v12
+      - uses: bridgecrewio/checkov-action@e6dcf77fb15653b65b78419c571f77580f2471d1 # v12
         with:
           directory: .
           framework: dockerfile,github_actions  # compose is covered by KICS
