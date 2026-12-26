@@ -92,7 +92,7 @@ jobs:
           image: tracehunter:ci
           format: spdx-json
           output-file: sbom.spdx.json
-      - uses: anchore/scan-action@1638637db639e0ade3258b51db49a9a137574c3e # v6 (Grype)
+      - uses: anchore/scan-action@11983a512817154c80a9db660c1a184be7513ed6 # v6 (Grype)
         with:
           image: tracehunter:ci
           fail-build: true
